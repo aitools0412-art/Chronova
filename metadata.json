@@ -1,0 +1,6 @@
+{
+  "name": "Clock",
+  "description": "An elegant, iOS-inspired clock system containing World Clock, Alarm, Stopwatch, Timer, and customizable Settings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
